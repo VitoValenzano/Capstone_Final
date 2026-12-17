@@ -1,0 +1,13 @@
+# Python packages only. Most people should use environment.yml instead, since
+# it also installs the CUDA compiler. This file is for when you just want the
+# Python version of the analytics (no C++/GPU build):
+#   pip install -r requirements.txt
+numpy>=1.26
+matplotlib>=3.8
+pytest>=8
+
+# Only needed to run YOLO on video (extract_tracks.py, dashboard --live).
+# Install PyTorch with CUDA first, from https://pytorch.org/get-started/locally/
+opencv-python>=4.8
+ultralytics>=8.3
+lap

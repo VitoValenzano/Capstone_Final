@@ -1,0 +1,36 @@
+# Everything the project needs in one conda environment:
+#   conda env create -f environment.yml
+#   conda activate tsa
+# The CUDA compiler comes from conda too, so you don't need to install the
+# CUDA toolkit separately. You do need an NVIDIA driver new enough for CUDA 13
+# (run nvidia-smi, it should say "CUDA Version: 13.x" or higher).
+name: tsa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  # CUDA compiler + headers for building the kernels. Stuck on 13.3 on
+  # purpose, see the README's "Why the toolchain is set up this way"
+  - cuda-version=13.3
+  - cuda-nvcc=13.3
+  - cuda-cudart-dev
+  - cuda-cccl
+  - cuda-nvtx-dev
+  - pip:
+      # PyTorch with its own copy of the CUDA runtime (for YOLO). Pinned to the
+      # exact +cu128 build on purpose: without the "+cu128" pip grabs a newer
+      # CPU-only build from PyPI and YOLO quietly runs on the CPU
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.11.0+cu128
+      - torchvision==0.26.0+cu128
+      - ultralytics>=8.3
+      - opencv-python>=4.8
+      - lap                 # needed by the ByteTrack tracker
+      - numpy>=1.26
+      - matplotlib>=3.8     # report figures
+      - pytest>=8
+      # building the C++ / CUDA code and the Python module
+      - cmake>=3.24
+      - ninja
+      - pybind11>=2.12

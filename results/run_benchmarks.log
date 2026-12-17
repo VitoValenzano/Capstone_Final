@@ -1,0 +1,96 @@
+== sweep
+real      n=    26 python     thr= 1 brute tight  total     3.005 ms (p90     4.680)  pet    1.424 ttc   0.097 heat   0.735  events 34/48  [22.9 s]
+real      n=    26 cpu        thr= 1 grid  tight  total     0.056 ms (p90     0.079)  pet    0.019 ttc   0.006 heat   0.029  events 34/48  [0.5 s]
+real      n=    26 cpu        thr= 4 grid  tight  total     0.043 ms (p90     0.053)  pet    0.020 ttc   0.007 heat   0.013  events 34/48  [0.4 s]
+real      n=    26 cpu        thr= 0 grid  tight  total     0.056 ms (p90     0.070)  pet    0.030 ttc   0.010 heat   0.013  events 34/48  [0.5 s]
+real      n=    26 gpu        thr= 0 grid  tight  total     0.250 ms (p90     0.283)  pet    0.073 ttc   0.092 heat   0.015  events 34/48  [2.1 s]
+real      n=    26 gpu        thr= 0 grid  paced  total     1.543 ms (p90     2.336)  pet    0.298 ttc   0.474 heat   0.097  events 34/48  [240.2 s]
+real      n=    26 gpu_double thr= 0 grid  tight  total     0.308 ms (p90     0.391)  pet    0.081 ttc   0.122 heat   0.038  events 34/48  [2.6 s]
+synthetic n=   100 python     thr= 1 brute tight  total    46.314 ms (p90    48.846)  pet   40.652 ttc   0.287 heat   2.555  events 71/23  [8.7 s]
+synthetic n=   100 cpu        thr= 1 brute tight  total     5.354 ms (p90     5.800)  pet    5.267 ttc   0.054 heat   0.020  events 71/23  [1.0 s]
+synthetic n=   100 cpu        thr= 0 brute tight  total     0.799 ms (p90     0.835)  pet    0.720 ttc   0.048 heat   0.018  events 71/23  [0.2 s]
+synthetic n=   100 gpu        thr= 0 brute tight  total     0.835 ms (p90     0.870)  pet    0.163 ttc   0.455 heat   0.045  events 71/23  [0.3 s]
+synthetic n=   100 gpu_double thr= 0 brute tight  total     0.689 ms (p90     0.745)  pet    0.355 ttc   0.216 heat   0.017  events 71/23  [0.2 s]
+synthetic n=   100 cpu        thr= 1 grid  tight  total     0.203 ms (p90     0.264)  pet    0.139 ttc   0.042 heat   0.015  events 71/23  [0.1 s]
+synthetic n=   100 cpu        thr= 0 grid  tight  total     0.133 ms (p90     0.147)  pet    0.058 ttc   0.045 heat   0.018  events 71/23  [0.0 s]
+synthetic n=   100 gpu        thr= 0 grid  tight  total     0.271 ms (p90     0.287)  pet    0.076 ttc   0.116 heat   0.012  events 71/23  [0.1 s]
+synthetic n=   100 gpu_double thr= 0 grid  tight  total     0.361 ms (p90     0.381)  pet    0.078 ttc   0.195 heat   0.016  events 71/23  [0.1 s]
+synthetic n=   100 gpu        thr= 0 grid  paced  total     1.514 ms (p90     1.606)  pet    0.193 ttc   0.634 heat   0.063  events 71/23  [8.3 s]
+synthetic n=   200 python     thr= 1 brute tight  total   155.971 ms (p90   162.984)  pet  144.165 ttc   1.332 heat   5.078  events 251/57  [28.6 s]
+synthetic n=   200 cpu        thr= 1 brute tight  total    20.813 ms (p90    21.686)  pet   20.596 ttc   0.151 heat   0.044  events 251/57  [3.7 s]
+synthetic n=   200 cpu        thr= 0 brute tight  total     2.547 ms (p90     2.674)  pet    2.416 ttc   0.092 heat   0.025  events 251/57  [0.5 s]
+synthetic n=   200 gpu        thr= 0 brute tight  total     1.087 ms (p90     1.119)  pet    0.265 ttc   0.613 heat   0.044  events 251/57  [0.3 s]
+synthetic n=   200 gpu_double thr= 0 brute tight  total     1.327 ms (p90     1.456)  pet    0.889 ttc   0.329 heat   0.016  events 251/57  [0.3 s]
+synthetic n=   200 cpu        thr= 1 grid  tight  total     0.493 ms (p90     0.712)  pet    0.307 ttc   0.139 heat   0.029  events 251/57  [0.1 s]
+synthetic n=   200 cpu        thr= 0 grid  tight  total     0.206 ms (p90     0.222)  pet    0.077 ttc   0.086 heat   0.024  events 251/57  [0.1 s]
+synthetic n=   200 gpu        thr= 0 grid  tight  total     0.316 ms (p90     0.347)  pet    0.077 ttc   0.160 heat   0.012  events 251/57  [0.1 s]
+synthetic n=   200 gpu_double thr= 0 grid  tight  total     0.519 ms (p90     0.595)  pet    0.087 ttc   0.329 heat   0.016  events 251/57  [0.2 s]
+synthetic n=   500 python     thr= 1 brute tight  total  1387.746 ms (p90  1418.262)  pet 1346.521 ttc  14.703 heat  12.600  events 511/142  [225.5 s]
+synthetic n=   500 cpu        thr= 1 brute tight  total   128.152 ms (p90   132.557)  pet  127.548 ttc   0.402 heat   0.117  events 511/142  [22.5 s]
+synthetic n=   500 cpu        thr= 0 brute tight  total    12.755 ms (p90    13.212)  pet   12.481 ttc   0.142 heat   0.057  events 511/142  [2.2 s]
+synthetic n=   500 gpu        thr= 0 brute tight  total     0.490 ms (p90     0.517)  pet    0.245 ttc   0.160 heat   0.014  events 511/142  [0.4 s]
+synthetic n=   500 gpu_double thr= 0 brute tight  total     5.079 ms (p90     5.128)  pet    4.655 ttc   0.298 heat   0.017  events 511/142  [1.0 s]
+synthetic n=   500 cpu        thr= 1 grid  tight  total     1.339 ms (p90     1.504)  pet    0.804 ttc   0.392 heat   0.089  events 511/142  [0.3 s]
+synthetic n=   500 cpu        thr= 0 grid  tight  total     0.374 ms (p90     0.420)  pet    0.153 ttc   0.132 heat   0.048  events 511/142  [0.1 s]
+synthetic n=   500 gpu        thr= 0 grid  tight  total     0.313 ms (p90     0.327)  pet    0.082 ttc   0.150 heat   0.013  events 511/142  [0.1 s]
+synthetic n=   500 gpu_double thr= 0 grid  tight  total     0.490 ms (p90     0.515)  pet    0.097 ttc   0.294 heat   0.017  events 511/142  [0.1 s]
+synthetic n=  1000 cpu        thr= 1 brute tight  total   508.997 ms (p90   558.706)  pet  507.903 ttc   0.820 heat   0.193  events 1141/259  [89.1 s]
+synthetic n=  1000 cpu        thr= 0 brute tight  total    50.652 ms (p90    53.999)  pet   50.133 ttc   0.269 heat   0.108  events 1141/259  [8.8 s]
+synthetic n=  1000 gpu        thr= 0 brute tight  total     1.122 ms (p90     1.189)  pet    0.847 ttc   0.166 heat   0.014  events 1141/259  [0.5 s]
+synthetic n=  1000 gpu_double thr= 0 brute tight  total    18.179 ms (p90    18.300)  pet   17.695 ttc   0.334 heat   0.019  events 1141/259  [3.2 s]
+synthetic n=  1000 cpu        thr= 1 grid  tight  total     2.587 ms (p90     2.767)  pet    1.569 ttc   0.793 heat   0.150  events 1141/259  [0.6 s]
+synthetic n=  1000 cpu        thr= 0 grid  tight  total     0.663 ms (p90     0.715)  pet    0.280 ttc   0.210 heat   0.084  events 1141/259  [0.2 s]
+synthetic n=  1000 gpu        thr= 0 grid  tight  total     0.357 ms (p90     0.376)  pet    0.085 ttc   0.178 heat   0.013  events 1141/259  [0.1 s]
+synthetic n=  1000 gpu_double thr= 0 grid  tight  total     0.558 ms (p90     0.631)  pet    0.126 ttc   0.309 heat   0.019  events 1141/259  [0.2 s]
+synthetic n=  1000 gpu        thr= 0 grid  paced  total     2.870 ms (p90     3.473)  pet    0.579 ttc   1.196 heat   0.097  events 1141/259  [8.3 s]
+synthetic n=  2000 cpu        thr= 0 brute tight  total   194.064 ms (p90   203.558)  pet  193.113 ttc   0.544 heat   0.181  events 2734/599  [33.2 s]
+synthetic n=  2000 gpu        thr= 0 brute tight  total     3.332 ms (p90     3.381)  pet    2.929 ttc   0.261 heat   0.015  events 2734/599  [0.9 s]
+synthetic n=  2000 gpu_double thr= 0 brute tight  total    70.230 ms (p90    70.697)  pet   69.562 ttc   0.453 heat   0.025  events 2734/599  [12.1 s]
+synthetic n=  2000 cpu        thr= 1 grid  tight  total     5.453 ms (p90     5.734)  pet    3.236 ttc   1.731 heat   0.282  events 2734/599  [1.2 s]
+synthetic n=  2000 cpu        thr= 0 grid  tight  total     1.270 ms (p90     1.537)  pet    0.541 ttc   0.424 heat   0.138  events 2734/599  [0.3 s]
+synthetic n=  2000 gpu        thr= 0 grid  tight  total     0.478 ms (p90     0.491)  pet    0.098 ttc   0.259 heat   0.016  events 2734/599  [0.2 s]
+synthetic n=  2000 gpu_double thr= 0 grid  tight  total     0.773 ms (p90     0.814)  pet    0.193 ttc   0.417 heat   0.026  events 2734/599  [0.2 s]
+synthetic n=  5000 gpu        thr= 0 brute tight  total    18.837 ms (p90    18.950)  pet   18.204 ttc   0.350 heat   0.019  events 6937/1480  [3.3 s]
+synthetic n=  5000 cpu        thr= 1 grid  tight  total    13.875 ms (p90    14.431)  pet    8.313 ttc   4.554 heat   0.551  events 6937/1480  [2.9 s]
+synthetic n=  5000 cpu        thr= 0 grid  tight  total     3.473 ms (p90     3.630)  pet    1.694 ttc   0.996 heat   0.303  events 6937/1480  [0.9 s]
+synthetic n=  5000 gpu        thr= 0 grid  tight  total     0.714 ms (p90     0.824)  pet    0.153 ttc   0.338 heat   0.022  events 6937/1480  [0.4 s]
+synthetic n=  5000 gpu_double thr= 0 grid  tight  total     1.112 ms (p90     1.191)  pet    0.391 ttc   0.466 heat   0.039  events 6937/1480  [0.3 s]
+synthetic n= 10000 gpu        thr= 0 brute tight  total    73.745 ms (p90    74.331)  pet   72.668 ttc   0.473 heat   0.139  events 14008/3001  [12.7 s]
+synthetic n= 10000 cpu        thr= 1 grid  tight  total    29.192 ms (p90    30.466)  pet   17.502 ttc   9.981 heat   0.841  events 14008/3001  [6.2 s]
+synthetic n= 10000 cpu        thr= 0 grid  tight  total     7.911 ms (p90     8.784)  pet    4.183 ttc   2.080 heat   0.555  events 14008/3001  [2.0 s]
+synthetic n= 10000 gpu        thr= 0 grid  tight  total     1.070 ms (p90     1.183)  pet    0.243 ttc   0.394 heat   0.072  events 14008/3001  [0.6 s]
+synthetic n= 10000 gpu_double thr= 0 grid  tight  total     1.861 ms (p90     1.952)  pet    0.703 ttc   0.637 heat   0.117  events 14008/3001  [0.5 s]
+synthetic n= 10000 gpu        thr= 0 grid  paced  total     7.042 ms (p90     7.462)  pet    2.643 ttc   2.621 heat   0.382  events 14008/3001  [8.3 s]
+synthetic n= 20000 gpu        thr= 0 brute tight  total   293.860 ms (p90   295.862)  pet  292.424 ttc   0.529 heat   0.157  events 29113/6221  [50.4 s]
+synthetic n= 20000 cpu        thr= 1 grid  tight  total    60.861 ms (p90    63.321)  pet   36.163 ttc  21.029 heat   1.581  events 29113/6222  [13.0 s]
+synthetic n= 20000 cpu        thr= 0 grid  tight  total    16.355 ms (p90    16.975)  pet    8.828 ttc   4.235 heat   1.117  events 29113/6222  [4.1 s]
+synthetic n= 20000 gpu        thr= 0 grid  tight  total     1.352 ms (p90     1.467)  pet    0.376 ttc   0.429 heat   0.090  events 29113/6221  [0.7 s]
+synthetic n= 20000 gpu_double thr= 0 grid  tight  total     3.059 ms (p90     3.245)  pet    1.325 ttc   1.011 heat   0.165  events 29113/6222  [0.8 s]
+synthetic n= 50000 cpu        thr= 1 grid  tight  total   170.365 ms (p90   177.718)  pet  100.059 ttc  61.230 heat   3.393  events 72049/14837  [36.0 s]
+synthetic n= 50000 cpu        thr= 0 grid  tight  total    45.594 ms (p90    47.611)  pet   24.363 ttc  12.206 heat   2.760  events 72049/14837  [10.9 s]
+synthetic n= 50000 gpu        thr= 0 grid  tight  total     3.067 ms (p90     3.515)  pet    0.937 ttc   0.734 heat   0.130  events 72049/14838  [1.3 s]
+synthetic n= 50000 gpu_double thr= 0 grid  tight  total     7.289 ms (p90     7.558)  pet    3.276 ttc   2.273 heat   0.327  events 72049/14837  [1.9 s]
+synthetic n= 50000 gpu        thr= 0 grid  paced  total    13.594 ms (p90    19.685)  pet    6.136 ttc   4.077 heat   0.527  events 72049/14838  [8.4 s]
+== live gpu imgsz 640
+gpu        analytics median 0.998 ms/frame (last 300 frames)
+pipeline median (last 60 frames): decode 9.6  detect 16.9  analytics 1.18  draw 5.5  ms -> 30 fps
+PET events 12 (< 1.5 s: 0), TTC events 13 (< 1.5 s: 3), 1800 frames
+== live cpu imgsz 640
+cpu        analytics median 0.082 ms/frame (last 300 frames)
+pipeline median (last 60 frames): decode 10.0  detect 17.4  analytics 0.26  draw 5.7  ms -> 29 fps
+PET events 12 (< 1.5 s: 0), TTC events 13 (< 1.5 s: 3), 1800 frames
+== live gpu imgsz 1280
+gpu        analytics median 0.720 ms/frame (last 300 frames)
+pipeline median (last 60 frames): decode 8.7  detect 16.8  analytics 0.91  draw 4.8  ms -> 32 fps
+PET events 7 (< 1.5 s: 0), TTC events 14 (< 1.5 s: 1), 1800 frames
+== prototype
+frame    99     988.9 ms  detect  17.7  stored tracks    58
+frame   199    1286.1 ms  detect  29.7  stored tracks    69
+frame   299    1614.3 ms  detect  30.2  stored tracks    77
+frame   399    1817.9 ms  detect  29.6  stored tracks    85
+frame   499    2193.5 ms  detect  29.4  stored tracks    99
+frame   599    2507.6 ms  detect  29.2  stored tracks   110
+frame   699    2594.0 ms  detect  30.9  stored tracks   114
+frame   799    3213.8 ms  detect  31.3  stored tracks   123
+803 frames -> results/prototype_frames.csv
+== done

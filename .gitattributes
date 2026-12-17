@@ -1,0 +1,4 @@
+# cmd needs Windows line endings in .bat files (labels and goto break otherwise)
+*.bat text eol=crlf
+# sh scripts need Unix line endings
+*.sh text eol=lf

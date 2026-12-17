@@ -1,0 +1,23 @@
+# build output
+cpp/build/
+cuda/build/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated data and large media (the video is linked in the README)
+data/
+*.mp4
+*.avi
+*.mov
+*.onnx
+*.engine
+
+# editor and OS clutter
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
